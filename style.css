@@ -1,0 +1,27 @@
+*{
+    font-size: 20px;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    background-color: rgb(207, 59, 133);
+}
+
+h3{
+    color: rgb(38, 16, 58);
+}
+
+h4{
+    color: rgb(46, 55, 175);
+}
+
+.myclass{
+    color: cyan;
+}
+
+#myid{
+    color:blanchedalmond;
+}
+
+h5,p{
+    color: rgb(48, 197, 11);
+}
